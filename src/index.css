@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-lcars: "Antonio", sans-serif;
+  
+  --color-lcars-orange: #ff9900;
+  --color-lcars-purple: #9966cc;
+  --color-lcars-blue: #9999ff;
+  --color-lcars-pink: #cc6699;
+  --color-lcars-yellow: #ffcc00;
+  --color-lcars-tan: #ffcc99;
+  --color-lcars-red: #cc0000;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-white font-lcars uppercase tracking-wider;
+  }
+}
+
+@layer components {
+  .lcars-elbow-top-left {
+    @apply rounded-tl-[40px] border-t-[20px] border-l-[40px];
+  }
+  
+  .lcars-elbow-bottom-left {
+    @apply rounded-bl-[40px] border-b-[20px] border-l-[40px];
+  }
+
+  .lcars-pill {
+    @apply rounded-full px-4 py-1 font-bold text-black transition-opacity hover:opacity-80;
+  }
+
+  .lcars-block {
+    @apply h-8 mb-1 flex items-center justify-end pr-2 text-black font-bold text-xs;
+  }
+}

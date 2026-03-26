@@ -1,0 +1,5 @@
+{
+  "name": "Teletext Image Converter",
+  "description": "Convert images to teletext-compatible graphics with 76x72 resolution, color reduction (median cut), and level controls.",
+  "requestFramePermissions": []
+}
